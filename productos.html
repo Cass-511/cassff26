@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FIFA 2026 — Productos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-stadium">
+  <div class="noise"></div>
+
+  <header class="site-head sticky">
+    <div class="brand clickable" onclick="window.location='productos.html'">
+      <svg viewBox="0 0 24 24" class="logo"><path d="M12 2l3.09 6.26L22 9.27l-5 4.85L18.18 22 12 18.77 5.82 22 7 14.12l-5-4.85 6.91-1.01L12 2z"/></svg>
+      <span>FansStore — Catálogo</span>
+    </div>
+
+    <nav class="actions">
+      <div class="search">
+        <input id="q" type="search" placeholder="Buscar camisetas, balones, país…" />
+        <button id="clearSearch" class="icon-btn" title="Limpiar">✕</button>
+      </div>
+
+      <select id="filterCategory" class="select">
+        <option value="all">Todas las categorías</option>
+        <option value="camisetas">Camisetas</option>
+        <option value="balones">Balones</option>
+        <option value="coleccionables">Coleccionables</option>
+      </select>
+
+      <select id="sortBy" class="select">
+        <option value="featured">Destacados</option>
+        <option value="priceAsc">Precio Menor-Mayor</option>
+        <option value="priceDesc">Precio Mayor-Menor</option>
+        <option value="nameAsc">Nombre A–Z</option>
+      </select>
+
+      <button id="logout" class="btn btn-ghost">Salir</button>
+      <button id="cartBtn" class="icon-btn" title="Carrito">
+        🛒 <span id="cartCount" class="badge">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero glass">
+      <div>
+        <h1>Bienvenido FansStore</h1>
+        <p>Explora artículos oficiales inspirados en las sedes de Estados Unidos, México y Canadá.</p>
+      </div>
+      <picture>
+        <img src="https://okdiario.com/img/2019/08/10/origen-del-futbol.jpg" alt="Balón de fútbol en estadio" loading="lazy">
+      </picture>
+    </section>
+
+    <section id="grid" class="grid"></section>
+
+    <dialog id="cartModal" class="modal">
+      <form method="dialog" class="card glass">
+        <h2>Tu carrito</h2>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-total">
+          <strong>Total:</strong> <span id="cartTotal">$0.00</span>
+        </div>
+        <menu class="modal-actions">
+          <button class="btn btn-ghost">Seguir comprando</button>
+          <button id="checkout" type="button" class="btn btn-primary">Comprar</button>
+        </menu>
+      </form>
+    </dialog>
+  </main>
+
+<footer class="mini-footer">
+  <div class="mini-wrap">
+    <div class="mini-col">
+      <div class="mini-brand">Fans<span>Store</span></div>
+      <p class="mini-txt">
+        La mejor tienda de fans de futbol con artículos oficiales y ediciones especiales.
+      </p>
+    </div>
+
+    <div class="mini-col">
+      <h5>Categorías</h5>
+      <ul>
+        <li><a href="#">Calzado</a></li>
+        <li><a href="#">Accesorios</a></li>
+        <li><a href="#">Ropa</a></li>
+        <li><a href="#">Carrito</a></li>
+      </ul>
+    </div>
+
+    <div class="mini-col">
+      <h5>Soporte</h5>
+      <ul>
+        <li><a href="#">Envíos y devoluciones</a></li>
+        <li><a href="#">Preguntas frecuentes</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="#">Privacidad</a></li>
+      </ul>
+    </div>
+
+    <div class="mini-col">
+      <h5>Novedades</h5>
+      <p class="mini-txt">Lo mejor del mercado de tus equipos favoritos</p>
+    </div>
+  </div>
+
+  <div class="mini-copy">
+    ©️ 2025 FUTBOLSHOP. Todos los derechos reservados.
+  </div>
+</footer>
+
+
+
+  <script src="main.js"></script>
+</body>
+</html>

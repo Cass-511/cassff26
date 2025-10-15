@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fans Store — Iniciar sesión</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-stadium">
+  <div class="noise"></div>
+
+  <header class="site-head">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" class="logo"><path d="M12 2l3.09 6.26L22 9.27l-5 4.85L18.18 22 12 18.77 5.82 22 7 14.12l-5-4.85 6.91-1.01L12 2z"/></svg>
+      <span>FansStore</span>
+    </div>
+  </header>
+
+  <main class="center-wrap">
+    <section class="card glass card-auth">
+      <h1 class="title">Inicia sesión</h1>
+      <p class="muted">Accede al catálogo oficial de mercancía y ediciones especiales del Mundial 2026.</p>
+
+      <form id="loginForm" class="form">
+        <label class="field">
+          <span>Correo</span>
+          <input type="email" id="email" placeholder="tu@correo.com" required />
+        </label>
+
+        <label class="field">
+          <span>Contraseña</span>
+          <input type="password" id="password" placeholder="••••••••" minlength="6" required />
+        </label>
+
+        <button type="submit" class="btn btn-primary">Entrar</button>
+
+        <div class="help">
+          <label class="remember">
+            <input type="checkbox" id="remember" /> Recordarme
+          </label>
+          <a href="#" class="link">¿Olvidaste tu contraseña?</a>
+        </div>
+      </form>
+
+      <div class="divider"><span>o</span></div>
+
+      <div class="oauth">
+        <button class="btn btn-ghost" type="button" data-oauth="google">Continuar con Google</button>
+        <button class="btn btn-ghost" type="button" data-oauth="apple">Continuar con Apple</button>
+      </div>
+
+      <!-- CTA crear cuenta -->
+      <p class="muted small center mt-12">
+        ¿No tienes cuenta?
+        <button id="openSignup" class="link-btn" type="button">Crea una aquí</button>
+      </p>
+    </section>
+  </main>
+
+  <!-- ===== Modal Crear cuenta ===== -->
+  <dialog class="modal" id="signupModal" aria-labelledby="signupTitle">
+    <section class="card glass card-auth auth-small">
+      <h2 class="title" id="signupTitle">Crear cuenta</h2>
+      <p class="muted">Regístrate para disfrutar de FansStore.</p>
+
+      <form id="signupForm" class="form">
+        <label class="field">
+          <span>Nombre</span>
+          <input type="text" id="su_name" placeholder="Tu nombre" required />
+        </label>
+
+        <label class="field">
+          <span>Correo</span>
+          <input type="email" id="su_email" placeholder="tu@correo.com" required />
+        </label>
+
+        <label class="field">
+          <span>Contraseña</span>
+          <input type="password" id="su_pass" placeholder="Mínimo 6 caracteres" minlength="6" required />
+        </label>
+
+        <label class="field">
+          <span>Confirmar contraseña</span>
+          <input type="password" id="su_pass2" placeholder="Repite la contraseña" minlength="6" required />
+        </label>
+
+        <label class="remember">
+          <input type="checkbox" id="su_terms" required />
+          Acepto los términos y la política de privacidad
+        </label>
+
+        <button type="submit" class="btn btn-primary">Crear cuenta</button>
+        <button type="button" class="btn btn-ghost" id="closeSignup">Cancelar</button>
+      </form>
+    </section>
+  </dialog>
+  <!-- ===== Fin modal ===== -->
+
+  <!-- Footer mini -->
+  <footer class="mini-footer">
+    <div class="mini-wrap">
+      <div class="mini-col">
+        <div class="mini-brand">Fans<span>Store</span></div>
+        <p class="mini-txt">La mejor tienda de fans de futbol con artículos oficiales y ediciones especiales.</p>
+      </div>
+      <div class="mini-col">
+        <h5>Categorías</h5>
+        <ul>
+          <li><a href="#">Calzado</a></li>
+          <li><a href="#">Accesorios</a></li>
+          <li><a href="#">Ropa</a></li>
+          <li><a href="#">Carrito</a></li>
+        </ul>
+      </div>
+      <div class="mini-col">
+        <h5>Soporte</h5>
+        <ul>
+          <li><a href="#">Envíos y devoluciones</a></li>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Contacto</a></li>
+          <li><a href="#">Privacidad</a></li>
+        </ul>
+      </div>
+      <div class="mini-col">
+        <h5>Novedades</h5>
+        <p class="mini-txt">Lo mejor del mercado de tus equipos favoritos</p>
+      </div>
+    </div>
+    <div class="mini-copy">©️ 2025 FUTBOLSHOP. Todos los derechos reservados.</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
